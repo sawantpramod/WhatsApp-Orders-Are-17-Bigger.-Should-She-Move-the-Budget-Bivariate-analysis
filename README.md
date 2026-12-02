@@ -1,4 +1,4 @@
-# WhatsApp-Orders-Are-17-Bigger.-Should-She-Move-the-Budget-Bivariate-analysis
+# WhatsApp_Orders_Are_17_%_Bigger_Should_She_Move_the_Budget_Bivariate_analysis
 Part 2: One boutique owner, three new columns, eight steps from correlation to A/B test sizing, and a hidden group that changes the answer-with reproducible numbers
 n Part 1, Priya learned that her average order of ₹1,556 was not the norm. The average one was ₹1,092. She needed about 515 orders in a month to get to ₹8 lakh.
 Then her marketing lead came back with a new idea. "WhatsApp customers spend more per order. Let's move the budget there."
